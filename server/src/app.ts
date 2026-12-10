@@ -218,7 +218,7 @@ export function createApp(config?: Config) {
   // base URL calls `/models` and `/chat/completions` with no `/v1`.
   app.use(addMissingV1Prefix);
   app.use(cors({
-    origin: ["https://github.io", "http://localhost:3001", "http://127.0.0.1:3001"],
+    origin: ["https://william-vale.github.io", "http://localhost:3001", "http://127.0.0.1:3001"],
     credentials: true
   }));
   // Two-tier JSON body limits. The LLM wire surfaces carry vision payloads —
